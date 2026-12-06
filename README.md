@@ -45,7 +45,6 @@ Windows (PowerShell):
 setx OPENAI_API_KEY "your-api-key-here"
 ```
 
-⚠️ Never hardcode your API key in the source code.
 
 ### ▶️ Run the App
 ```
